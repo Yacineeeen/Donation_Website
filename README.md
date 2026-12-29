@@ -1,22 +1,43 @@
-# Donation Website
+# Sadaka — Charity & Donation Web Platform
 
-A responsive web platform built with **PHP (MVC)**, **HTML**, **CSS**, and **JavaScript** enabling users to create and manage donation campaigns, contribute, and track donations.
+PHP web platform for a charity: donation campaigns, events with sponsors, charity auctions, a community blog and a complaints desk, with a public site and an admin back office.
 
-## Project Structure
+> ESPRIT team project. ✏️ **To fill in:** the year, your role and the modules you built.
 
-- controller/ — Application controllers handling campaign, donation, and contact logic
-- model/ — Data models and database interactions
-- iew/ — Frontend views and templates
-- ssets/ — Stylesheets, scripts, and static media
-- config.php — Database and application configuration
-- contact_process.php — Contact form handler
-- composer.json — PHP dependencies (endor/)
+## Features
 
-## Tech Stack
+- **Donations** — campaigns ("causes"), donating, donation history and management
+- **Events & sponsors** — events, participation sign-up, sponsor management, calendar / agenda
+- **Charity auctions** — items, bids, bid history and offers
+- **Blog** — publications and comments
+- **Complaints** — users file complaints, admins reply
+- **Users** — registration, login, account activation, password reset, VIP membership, admin accounts
 
-- **Backend:** PHP (MVC architecture, Composer)
-- **Frontend:** HTML5, CSS3, JavaScript
+## Tech stack
+
+PHP (MVC: `controller/`, `model/`, `view/`) · MySQL (PDO) · HTML5 · CSS3 / SCSS · JavaScript · Composer
+
+## Run it locally
+
+```bash
+# 1. Create a MySQL database named "sadaka" and import the schema
+# 2. Set the connection in config.php
+composer install
+# 3. Serve the folder with Apache (XAMPP / WAMP) and open view/index.php
+```
+
+> ✏️ **To fill in:** the SQL schema file and 2–3 screenshots.
+
+## Project structure
+
+```text
+controller/   business logic per module (donations, events, auctions, blog, complaints, users)
+model/        entities
+view/         public pages and admin back office
+assets/       styles, scripts, images
+config.php    database connection
+```
 
 ## Author
 
-- **Mohamed Yassine Abidi** — [GitHub](https://github.com/Yacineeeen) · [LinkedIn](https://www.linkedin.com/in/mohamed-yassine-abidi/)
+**Mohamed Yassine Abidi** — [GitHub](https://github.com/Yacineeeen) · [LinkedIn](https://www.linkedin.com/in/mohamed-yassine-abidi/)
