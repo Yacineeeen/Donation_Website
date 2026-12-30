@@ -14,11 +14,13 @@ PHP web platform for a charity: donation campaigns, events with sponsors, charit
 
 ## 🎬 Demo
 
-> 📸 Screenshots and a demo video are on the way.
+Project presentation:
 
-<!-- ✏️ TO ADD from "Projects Github": 2–3 screenshots (docs/screenshots/), demo video or live link -->
+| Website mockup | Services |
+|---|---|
+| <img src="docs/screenshots/mockup.jpg" alt="Website mockup"> | <img src="docs/screenshots/services.jpg" alt="Services"> |
 
-> ESPRIT team project. ✏️ **To fill in:** the year, your role and the modules you built.
+ESPRIT team project.
 
 ## Features
 
@@ -42,7 +44,7 @@ composer install
 # 3. Serve the folder with Apache (XAMPP / WAMP) and open view/index.php
 ```
 
-> ✏️ **To fill in:** the SQL schema file and 2–3 screenshots.
+> The SQL schema is not included in this repository.
 
 ## Project structure
 
