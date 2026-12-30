@@ -6,7 +6,7 @@ PHP web platform for a charity: donation campaigns, events with sponsors, charit
 
 <img src="https://img.shields.io/badge/ESPRIT-Team_project-14B8A6?style=flat-square" alt="ESPRIT · Team project"> <img src="https://img.shields.io/badge/PHP-0B2233?style=flat-square&logo=php&logoColor=5EEAD4" alt="PHP"> <img src="https://img.shields.io/badge/MySQL-0B2233?style=flat-square&logo=mysql&logoColor=5EEAD4" alt="MySQL"> <img src="https://img.shields.io/badge/JavaScript-0B2233?style=flat-square&logo=javascript&logoColor=5EEAD4" alt="JavaScript"> <img src="https://img.shields.io/badge/SCSS-0B2233?style=flat-square&logo=sass&logoColor=5EEAD4" alt="SCSS">
 
-[Demo](#-demo) · [Features](#features) · [Tech stack](#tech-stack) · [Run it locally](#run-it-locally) · [Project structure](#project-structure)
+[Demo](#-demo) · [Features](#features) · [Technical highlights](#technical-highlights) · [Tech stack](#tech-stack) · [Run it locally](#run-it-locally) · [Project structure](#project-structure)
 
 </div>
 
@@ -30,6 +30,15 @@ ESPRIT team project.
 - **Blog** — publications and comments
 - **Complaints** — users file complaints, admins reply
 - **Users** — registration, login, account activation, password reset, VIP membership, admin accounts
+
+## Technical highlights
+
+- **MVC in plain PHP** — entities in `model/`, business logic in `controller/`, pages in `view/`, with no framework
+- **Data access** — PDO with prepared statements on MySQL
+- **Authentication** — hashed passwords (`password_hash`), JWT cookies, reCAPTCHA, and separate user, VIP and admin accounts
+- **Auctions and donations** — the highest bid is computed per auction, with sorting by price and end date
+- **Notifications** — password reset by email (PHPMailer) and an SMS when a complaint is filed (Twilio)
+- **Events calendar** — agenda view built with FullCalendar
 
 ## Tech stack
 
